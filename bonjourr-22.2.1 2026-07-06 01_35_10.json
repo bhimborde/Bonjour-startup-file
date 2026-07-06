@@ -1,0 +1,264 @@
+{
+  "about": {
+    "browser": "chrome",
+    "version": "22.2.1"
+  },
+  "showall": true,
+  "lang": "en",
+  "dark": "system",
+  "favicon": "🚬",
+  "tabtitle": "Sallu",
+  "greeting": "",
+  "greetingsize": "3",
+  "greetingsmode": "auto",
+  "pagegap": 8,
+  "pagewidth": 600,
+  "time": true,
+  "main": false,
+  "dateformat": "auto",
+  "quicklinks": true,
+  "textShadow": 1,
+  "announcements": "major",
+  "review": -1,
+  "css": "",
+  "hide": {
+    "settingsicon": true
+  },
+  "linkstyle": "medium",
+  "linktitles": false,
+  "linkbackgrounds": true,
+  "linknewtab": false,
+  "linksrow": "5",
+  "linkiconradius": "2.4",
+  "linkgroups": {
+    "on": false,
+    "selected": "default",
+    "groups": [
+      "default"
+    ],
+    "pinned": [],
+    "synced": []
+  },
+  "backgrounds": {
+    "type": "urls",
+    "fadein": 1200,
+    "blur": 0,
+    "bright": 1,
+    "frequency": "pause",
+    "color": "#185A63",
+    "urls": "https://images.pexels.com/photos/31064522/pexels-photo-31064522.jpeg",
+    "images": "bonjourr-images-daylight",
+    "videos": "bonjourr-videos-daylight",
+    "mute": true,
+    "queries": {},
+    "texture": {
+      "type": "none"
+    },
+    "pausedImage": {
+      "color": "#26260c",
+      "urls": {
+        "full": "https://images.unsplash.com/photo-1729955148251-5b3396e7f515?ixid=M3w4ODczOHwwfDF8YWxsfHx8fHx8fHx8MTc1OTU5NjI4Nnw&ixlib=rb-4.1.0&auto=format&fit=crop&crop=entropy&h=2160&w=3840&q=80",
+        "medium": "https://images.unsplash.com/photo-1729955148251-5b3396e7f515?ixid=M3w4ODczOHwwfDF8YWxsfHx8fHx8fHx8MTc1OTU5NjI4Nnw&ixlib=rb-4.1.0&auto=format&fit=crop&crop=entropy&h=1080&w=1920&q=50",
+        "small": "https://images.unsplash.com/photo-1729955148251-5b3396e7f515?ixid=M3w4ODczOHwwfDF8YWxsfHx8fHx8fHx8MTc1OTU5NjI4Nnw&ixlib=rb-4.1.0&auto=format&fit=crop&crop=entropy&h=216&w=384&q=60"
+      },
+      "download": "https://unsplash.com/photos/ewxDzKgdR2w/download?ixid=M3w4ODczOHwwfDF8YWxsfHx8fHx8fHx8MTc1OTU5NjI4Nnw",
+      "exif": {
+        "aperture": "2.5",
+        "exposure_time": "1/500",
+        "focal_length": "35.0",
+        "iso": 400,
+        "make": "NIKON CORPORATION",
+        "model": "NIKON D750",
+        "name": "NIKON CORPORATION, NIKON D750"
+      },
+      "name": "Vasilina Sirotina",
+      "format": "image",
+      "page": "https://unsplash.com/photos/a-bunch-of-leaves-that-are-on-the-ground-ewxDzKgdR2w",
+      "username": "luniavis"
+    },
+    "pausedVideo": {
+      "urls": {
+        "full": "https://cdn.pixabay.com/video/2019/07/24/25492-350507896_large.mp4",
+        "medium": "https://cdn.pixabay.com/video/2019/07/24/25492-350507896_medium.mp4",
+        "small": "https://cdn.pixabay.com/video/2019/07/24/25492-350507896_small.mp4"
+      },
+      "format": "video",
+      "page": "https://pixabay.com/videos/id-25492/",
+      "username": "talipozer",
+      "duration": 11,
+      "thumbnail": "https://cdn.pixabay.com/video/2019/07/24/25492-350507896_large.jpg"
+    }
+  },
+  "clock": {
+    "size": 1,
+    "ampm": true,
+    "analog": false,
+    "seconds": false,
+    "ampmlabel": false,
+    "ampmposition": "top-left",
+    "worldclocks": false,
+    "timezone": "auto"
+  },
+  "worldclocks": [],
+  "analogstyle": {
+    "face": "none",
+    "hands": "modern",
+    "shape": "round",
+    "border": "#ffff",
+    "background": "#fff2"
+  },
+  "weather": {
+    "city": "kalyan-dombivali",
+    "unit": "metric",
+    "provider": "",
+    "moreinfo": "none",
+    "forecast": "auto",
+    "temperature": "actual",
+    "geolocation": "approximate"
+  },
+  "greetingscustom": {
+    "morning": "",
+    "afternoon": "",
+    "evening": "",
+    "night": ""
+  },
+  "notes": {
+    "on": false,
+    "width": 40,
+    "opacity": 0.1,
+    "align": "left",
+    "text": "## Edit this note!\n\n[ ] With markdown titles, lists, and checkboxes\n\n[ ] Learn more on https://bonjourr.fr/docs/overview#notes"
+  },
+  "searchbar": {
+    "on": true,
+    "background": "#fff0",
+    "width": 28,
+    "opacity": 0.1,
+    "newtab": false,
+    "suggestions": true,
+    "engine": "google",
+    "request": "",
+    "placeholder": "                              Feet Pics ?"
+  },
+  "quotes": {
+    "on": false,
+    "type": "classic",
+    "frequency": "day",
+    "author": false,
+    "last": 1783364823923
+  },
+  "pomodoro": {
+    "on": false,
+    "mode": "pomodoro",
+    "pause": 0,
+    "end": 0,
+    "timeFor": {
+      "pomodoro": 1500,
+      "break": 300,
+      "longbreak": 1200
+    },
+    "focus": false,
+    "sound": true,
+    "volume": 0.7,
+    "alarm": "marimba",
+    "history": []
+  },
+  "font": {
+    "size": "14.65",
+    "family": "Nunito",
+    "system": false,
+    "weightlist": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "weight": "400"
+  },
+  "supporters": {
+    "enabled": false
+  },
+  "move": {
+    "selection": "single",
+    "layouts": {
+      "single": {
+        "grid": [
+          [
+            "time"
+          ],
+          [
+            "searchbar"
+          ],
+          [
+            "quicklinks"
+          ]
+        ],
+        "items": {
+          "quicklinks": {
+            "text": "",
+            "box": "center"
+          },
+          "searchbar": {
+            "text": "",
+            "box": "center"
+          }
+        }
+      }
+    }
+  },
+  "linksflppgo": {
+    "_id": "linksflppgo",
+    "icon": {
+      "type": "url",
+      "value": "https://cdn-icons-png.flaticon.com/128/18763/18763763.png"
+    },
+    "order": 1,
+    "parent": "default",
+    "title": "Mail",
+    "url": "https://www.gmail.com"
+  },
+  "linksjbolgd": {
+    "_id": "linksjbolgd",
+    "icon": {
+      "type": "url",
+      "value": "https://cdn-icons-png.flaticon.com/128/9302/9302291.png"
+    },
+    "order": 0,
+    "parent": "default",
+    "title": "Youtube",
+    "url": "https://www.youtube.com"
+  },
+  "linksjqhbng": {
+    "_id": "linksjqhbng",
+    "icon": {
+      "type": "url",
+      "value": "https://cdn-icons-png.flaticon.com/128/9582/9582013.png"
+    },
+    "order": 3,
+    "parent": "default",
+    "title": "Gemini",
+    "url": "https://gemini.google.com/app"
+  },
+  "linksohdmnc": {
+    "_id": "linksohdmnc",
+    "order": 4,
+    "parent": "default",
+    "title": "ChatGPT",
+    "url": "https://chatgpt.com"
+  },
+  "linksqbkpdg": {
+    "_id": "linksqbkpdg",
+    "icon": {
+      "type": "url",
+      "value": "https://cdn-icons-png.flaticon.com/128/717/717414.png"
+    },
+    "order": 2,
+    "parent": "default",
+    "title": "Instagram",
+    "url": "https://www.instagram.com"
+  }
+}
